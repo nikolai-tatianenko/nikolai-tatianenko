@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=One+PASS+%2F+BLOCK+verdict+for+people+and+AI+agents;Project+memory+you+can+verify%2C+not+just+trust;Many+writers%2C+one+state%3A+conflicts+shown%2C+not+hidden;18%2B+years%2C+12%2B+in+engineering+leadership" alt="Typing SVG" /></a>
 
-📍 San Diego &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/TODO-linkedin-handle) &nbsp;·&nbsp; [GitHub](https://github.com/nikolai-tatianenko)
+📍 San Diego &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nikolai-tatianenko/) &nbsp;·&nbsp; [GitHub](https://github.com/nikolai-tatianenko)
 
 **I lead engineering teams and stay hands-on as an architect.**<br>
 The projects below are how I work: small, tested, written down.
