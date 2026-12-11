@@ -1,13 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:6366f1&text=Nikolai%20Tatianenko&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Engineering%20Leader%20%C2%B7%20Hands-on%20Architect%20%C2%B7%20AI-Driven%20Engineering%20Transformation&descAlignY=58&descSize=18&animation=twinkling" alt="Nikolai Tatianenko, Engineering Leader and Hands-on Architect" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f172a,100:6366f1&text=Nikolai%20Tatianenko&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Principal%20Architect%20%C2%B7%20Engineering%20Leader%20%C2%B7%20AI-Driven%20Engineering%20Transformation&descAlignY=58&descSize=18&animation=twinkling" alt="Nikolai Tatianenko, Principal Architect and Engineering Leader" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=One+PASS+%2F+BLOCK+verdict+for+people+and+AI+agents;Project+memory+you+can+verify%2C+not+just+trust;Many+writers%2C+one+state%3A+conflicts+shown%2C+not+hidden;18%2B+years%2C+12%2B+in+engineering+leadership" alt="Typing SVG" /></a>
 
 📍 San Diego &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nikolai-tatianenko/) &nbsp;·&nbsp; [GitHub](https://github.com/nikolai-tatianenko)
-
-**I lead engineering teams and stay hands-on as an architect.**<br>
-The projects below are how I work: small, tested, written down.
 
 </div>
 
@@ -26,7 +23,7 @@ Runs the checks a project already has (lint, types, tests, Lighthouse, scanners)
 A broken tool, a missing report or a timeout can never turn into a pass.
 
 `TypeScript` `CLI` `MCP` `React` `CI/CD`<br>
-✅ ~200 tests · 100% line coverage · MIT
+🧪 537 tests · 99.9% line coverage · MIT
 
 **Reflects:** delivery and production reliability; one quality bar shared by people, CI and AI agents.
 
@@ -104,39 +101,18 @@ One set of design tokens, one component library and one capability API for iOS, 
 
 ---
 
-### 👋 How I work
-
-- 🏗️ **Architect:** modular TypeScript monorepos, microfrontends, design systems, provider-independent AI platforms
-- 🤖 **AI adoption and agents:** tool rollout, training, MCP, RAG, multi-agent orchestration, evals
-- 👥 **Leadership:** engineering strategy, hiring, coaching technical leads, delivery and production reliability
-
----
-
 ### 🧰 Tech stack
 
 <div align="center">
 
-**Languages** &nbsp; TypeScript · JavaScript · Python · C# · C<br>
-**Frontend** &nbsp; React · Next.js · Vite · Tailwind · GraphQL<br>
+**Languages** &nbsp; TypeScript · JavaScript · Python · Rust · PHP · C# · C<br>
+**Frontend** &nbsp; React · Next.js · Vite · Rspack · Webpack · Tailwind · GraphQL<br>
 **Mobile** &nbsp; React Native · iOS · Android · Swift · Kotlin<br>
-**Backend & Data** &nbsp; Node.js · NestJS · PostgreSQL · SQLite · MongoDB · Redis<br>
-**Cloud & DevOps** &nbsp; AWS · GCP · Docker · Kubernetes · Terraform · GitHub Actions<br>
+**Backend & Data** &nbsp; Node.js · NestJS · Drupal · PostgreSQL · SQLite · MongoDB · Redis<br>
+**Cloud & DevOps** &nbsp; AWS · GCP · Docker · Kubernetes · Terraform · GitHub Actions · GitLab CI/CD<br>
 **AI** &nbsp; Claude · OpenAI · Cursor · Ollama · vLLM · MCP
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,postgres,docker,aws,githubactions&perline=9" alt="Core stack icons" />
-
-</div>
-
----
-
-### 📊 GitHub
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nikolai-tatianenko&layout=compact&hide_border=true&bg_color=0f172a&title_color=6366f1&text_color=e2e8f0" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikolai-tatianenko&layout=compact&hide_border=true&title_color=6366f1" alt="Top languages" />
-</picture>
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,rust,php,postgres,docker,aws,githubactions&perline=11" alt="Core stack icons" />
 
 </div>
 
