@@ -84,16 +84,16 @@ A broken remote stays contained: the page and the other remotes keep working.
 <tr>
 <td colspan="2" valign="top">
 
-#### 📱 [Universal design system](https://github.com/nikolai-tatianenko/react-native-universal-monorepo)
+#### 📱 [Universal Design System Monorepo](https://github.com/nikolai-tatianenko/universal-design-system-monorepo)
 
-One set of design tokens, one component library and one capability API for iOS, Android, web, Electron, Tauri and browser extensions. The same `sha256()` call is answered natively by C++, Swift/Kotlin, Rust or WebCrypto, and returns the same hash everywhere.
+Started with shared design tokens and React Native primitives, then expanded the same UI to iOS, Android, web, Electron, Tauri, and a Chrome extension. The demo calls one capability API: SHA-256 runs in C++ on mobile, Node in Electron, Rust in Tauri, and Web Crypto in the browser.
 
 `React Native` `Expo` `Nx` `Tailwind` `C++` `Rust`<br>
 🧪 Vitest, Playwright and Maestro on iOS and Android · Storybook
 
 **Reflects:** design systems and modular monorepos shared across mobile, web and desktop.
 
-[Repository](https://github.com/nikolai-tatianenko/react-native-universal-monorepo) · [Storybook](https://nikolai-tatianenko.github.io/react-native-universal-monorepo/)
+[Repository](https://github.com/nikolai-tatianenko/universal-design-system-monorepo) · [Storybook](https://nikolai-tatianenko.github.io/universal-design-system-monorepo/storybook/)
 
 </td>
 </tr>
